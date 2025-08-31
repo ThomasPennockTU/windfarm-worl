@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Hornsea 2",
+    "lat": 53.95,
+    "lng": 2.6,
+    "capacity": 1386,
+    "status": "Operational",
+    "country": "United Kingdom",
+    "offshore": true,
+    "owner": "Ørsted",
+    "year": 2022,
+    "van_oord": false
+  },
+  {
+    "name": "Dogger Bank A",
+    "lat": 55.01,
+    "lng": 1.8,
+    "capacity": 1200,
+    "status": "Under Construction",
+    "country": "United Kingdom",
+    "offshore": true,
+    "owner": "SSE / Equinor",
+    "year": 2024,
+    "van_oord": false
+  },
+  {
+    "name": "Borssele 1&2",
+    "lat": 51.67,
+    "lng": 2.8,
+    "capacity": 752,
+    "status": "Operational",
+    "country": "Netherlands",
+    "offshore": true,
+    "owner": "Ørsted",
+    "year": 2020,
+    "van_oord": true
+  },
+  {
+    "name": "Gansu Wind Farm",
+    "lat": 38.7,
+    "lng": 97.2,
+    "capacity": 796,
+    "status": "Operational",
+    "country": "China",
+    "offshore": false,
+    "owner": "Multiple",
+    "year": 2020,
+    "van_oord": false
+  },
+  {
+    "name": "Hollandse Kust Zuid",
+    "lat": 52.55,
+    "lng": 3.5,
+    "capacity": 1400,
+    "status": "Operational",
+    "country": "Netherlands",
+    "offshore": true,
+    "owner": "Vattenfall",
+    "year": 2023,
+    "van_oord": true
+  }
+]
